@@ -1,0 +1,20 @@
+# Python Color Detection Tool - Requirements for Streamlit Deployment
+# Install with: pip install -r requirements.txt
+
+# Computer Vision - Use headless version for Streamlit Cloud
+opencv-python-headless==4.8.1.78
+
+# Image handling and display
+Pillow>=8.0.0
+
+# Color name mapping and conversion
+webcolors>=1.11.1
+
+# Required for OpenCV on Streamlit Cloud
+numpy>=1.21.0
+
+# Streamlit for web deployment
+streamlit>=1.25.0
+
+# For Python 3.7+ compatibility
+typing-extensions>=3.10.0; python_version<"3.8"
